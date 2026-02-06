@@ -1,9 +1,10 @@
+#![allow(dead_code)]
+
 use clap::Parser;
-use nannou::prelude::*;
 use strum::VariantNames;
 
 use crate::{
-    app::{GenericProject, Project, ProjectModel},
+    app::{GenericProject, Project},
     projects::GridModel,
 };
 
@@ -16,7 +17,7 @@ fn main() {
 
     match app.command {
         cli::Commands::Run { project } => match project {
-            cli::Project::GridDemo => run_project::<GridModel>(),
+            cli::Project::GridDemo => GenericProject::<GridModel>::run(),
         },
         cli::Commands::List => {
             println!("Available projects:");
@@ -31,8 +32,3 @@ fn main() {
         }
     }
 }
-
-fn run_project<M: ProjectModel + 'static>() {
-    GenericProject::<M>::run()
-}
-

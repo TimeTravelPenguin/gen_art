@@ -1,3 +1,5 @@
+// Adopted from: https://github.com/nannou-org/nannou/blob/b670e7a385d658fde79c431366d7f629dc56655b/examples/nannou_basics/window_coordinates.rs
+
 use nannou::prelude::*;
 
 use crate::app::ProjectModel;
@@ -19,6 +21,7 @@ impl ProjectModel for Model {
 }
 
 impl Model {
+    #[allow(clippy::self_named_constructors)]
     pub fn model(_app: &App) -> Model {
         Model {}
     }

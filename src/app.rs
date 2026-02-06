@@ -1,4 +1,3 @@
-use std::marker::PhantomData;
 
 use nannou::prelude::{App, Frame, Update};
 
