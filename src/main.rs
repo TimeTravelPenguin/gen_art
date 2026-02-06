@@ -17,7 +17,7 @@ fn main() {
 
     match app.command {
         cli::Commands::Run { project } => match project {
-            cli::Project::GridDemo => GenericProject::<GridModel>::run(),
+            cli::Project::Coord => GenericProject::<GridModel>::run(),
         },
         cli::Commands::List => {
             println!("Available projects:");

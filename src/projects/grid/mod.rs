@@ -1,6 +1,6 @@
 // Adopted from: https://github.com/nannou-org/nannou/blob/b670e7a385d658fde79c431366d7f629dc56655b/examples/nannou_basics/window_coordinates.rs
 
-use nannou::prelude::*;
+use nannou::prelude::{App, Draw, Frame, Rect, Update, WHITE, gray, pt2, vec2};
 
 use crate::app::ProjectModel;
 

@@ -21,5 +21,5 @@ pub enum Commands {
 #[derive(Debug, EnumString, VariantNames, ValueEnum, Copy, Clone, PartialEq, Eq)]
 pub enum Project {
     /// A simple demo of a grid and crosshair, showing the window coordinates.
-    GridDemo,
+    Coord,
 }
