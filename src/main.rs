@@ -6,21 +6,22 @@ use strum::VariantNames;
 
 use crate::{
     app::{GenericProject, Project},
-    projects::GridModel,
+    projects::{DungeonModel, GridModel},
 };
 
 mod app;
 mod cli;
 mod projects;
 
-fn main() {
 fn main() -> Result<()> {
     color_eyre::install()?;
+
     let app = cli::Cli::parse();
 
     match app.command {
         cli::Commands::Run { project } => match project {
             cli::Project::Coord => GenericProject::<GridModel>::run(),
+            cli::Project::Dungeon => GenericProject::<DungeonModel>::run(),
         },
         cli::Commands::List => {
             println!("Available projects:");
@@ -34,5 +35,6 @@ fn main() -> Result<()> {
             );
         }
     }
+
     Ok(())
 }

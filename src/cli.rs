@@ -22,4 +22,6 @@ pub enum Commands {
 pub enum Project {
     /// A simple demo of a grid and crosshair, showing the window coordinates.
     Coord,
+    /// Generates a random dungeon using the Binary Space Partitioning (BSP) algorithm and visualizes it.
+    Dungeon,
 }

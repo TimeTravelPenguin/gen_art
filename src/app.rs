@@ -1,5 +1,8 @@
+use nannou::prelude::{App, Draw, Frame, Update};
 
-use nannou::prelude::{App, Frame, Update};
+pub trait Renderable {
+    fn render(&self, draw: &Draw);
+}
 
 pub trait ProjectModel {
     fn model(app: &App) -> Self
