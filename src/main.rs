@@ -1,6 +1,7 @@
 #![allow(dead_code)]
 
 use clap::Parser;
+use color_eyre::eyre::Result;
 use strum::VariantNames;
 
 use crate::{
@@ -13,6 +14,8 @@ mod cli;
 mod projects;
 
 fn main() {
+fn main() -> Result<()> {
+    color_eyre::install()?;
     let app = cli::Cli::parse();
 
     match app.command {
@@ -31,4 +34,5 @@ fn main() {
             );
         }
     }
+    Ok(())
 }
